@@ -1,1 +1,1 @@
-This repository contains sample for the paper titled "StickerMemes-HI: A Hindi Offensive Sticker Meme Dataset and a Teacher–Student Framework for Offensive Content Classification Using Multi-Task Knowledge Distillation". Full dataset and code will be available upon request.
+This repository contains sample data for the paper titled "StickerMemes-HI: A Hindi Offensive Sticker Meme Dataset and a Teacher–Student Framework for Offensive Content Classification Using Multi-Task Knowledge Distillation". Full dataset and code will be available upon request.
